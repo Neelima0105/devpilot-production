@@ -1,0 +1,4 @@
+[
+  {"id":"health_api","task":"Create a FastAPI health check endpoint.","expected_files":["main.py"],"expected_keywords":["FastAPI","/health","status"]},
+  {"id":"pdf_upload","task":"Create a FastAPI PDF upload API with validation.","expected_files":["main.py"],"expected_keywords":["UploadFile","File","pdf"]}
+]
